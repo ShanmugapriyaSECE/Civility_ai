@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+requests
+opencv-python
+torch
+transformers
+SpeechRecognition
+pydub
